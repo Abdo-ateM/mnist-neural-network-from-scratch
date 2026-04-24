@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Large extracted data files
+*.csv
+!sample_submission.csv
+
+# Model outputs
+*.pkl
+*.pt
+*.h5
